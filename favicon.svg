@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" width="40" height="40">
+  <g fill="#123536">
+    <path id="petal" d="M19 19C6 20 1 14 2 2C14 1 20 6 19 19"/>
+    <use href="#petal" transform="rotate(180 20 20)"/>
+    <use href="#petal" transform="rotate(90 20 20)" fill="#c6924d"/>
+    <use href="#petal" transform="rotate(270 20 20)"/>
+  </g>
+</svg>
